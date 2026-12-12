@@ -1,5 +1,5 @@
 ---
-title: When Humans Love Machines
+title:Romantic relationships with AI chatbots
 authors: Sara Colombo and Sofia Butera
 ---
 
